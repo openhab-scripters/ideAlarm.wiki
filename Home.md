@@ -1,5 +1,3 @@
-# Welcome to the ideAlarm wiki!
-
 ## About
 ideAlarm is written in Jython and runs on openHAB 2.
 
