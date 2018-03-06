@@ -57,7 +57,7 @@ Below is an example of an alarm zone. (It's not the complete configuration file)
 * **canArmWithTrippedSensors**: (Required) Set this to true if you want to be able to arm this zone even if sensors are tripped when arming. If set to false, arming attempts with tripped sensors won't be possible and will  cause an error.
 
 ## Sensors in the configuration file
-* **name**: String. The key value for each defined section (sensor). This must be the name of an openHAB item.
+* **name**: String. The key value for each defined sensor. This must be the name of an openHAB item.
 * **sensorClass**: String. Must be set to either `A` or `B`. Sensors defined as `A` will trigger in any arming mode, e.g. when the zone's arming mode is `Armed Home` or `Armed Away`. Sensors defined as `B` will only trigger when the zone's arming mode is `Armed Away`.
 * **nag**: Boolean. Determines if the sensor shall be included in the nagging feature.
 * **nagTimeoutMins**: Integer. The number of minutes after which a sensor will be regarded as timed out and therefore will be nagged about. Nagging will only occur for sensors in disarmed zones and also for sensors with sensorClass set to B` when the zone is armed home. Nagging will not occur for disabled sensors. Also, nagging will only occur for sensors that has armWarn set to true.
