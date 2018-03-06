@@ -2,7 +2,7 @@
 
 #### Prerequisits
 
-The following should be installed, configured, tested and running before continuing with installing ideAlarm:
+The following should be installed, configured, tested and working before continuing with installing ideAlarm:
 
 * [openHAB](https://docs.openhab.org/index.html) version **2.2** or later
 * [Jython scripting for openHAB 2.x](https://github.com/steve-bate/openhab2-jython)
