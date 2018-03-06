@@ -51,7 +51,16 @@ Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire=
 ```
 
 #### Create and edit the config file
-* Copy the text from [The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py) and paste it into a new file named $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+* Download [The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+
+Example linux commands for downloading the example configuration file followed by changing file owner and group:
+
+```
+sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py
+sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+```
+
+
 * Make your changes to the configuration file to suit your system.
 * Copy and paste your configuration file into the form on [PythonBuddy](https://pythonbuddy.com/) to verify that it has the correct Python syntax. The two org.eclipse.smarthome imports will fail but you can ignore that.
 * Save the file.
