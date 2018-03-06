@@ -50,7 +50,7 @@ Switch Z1_Nag_Timer "Z1 nag timer [%s]" <time> (G_Timer) {expire="4m,command=OFF
 Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire="20s,command=OFF"}
 ```
 
-#### Create and edit the config file
+#### Create the config file
 * Download [The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
 
 Example linux commands for doing that followed by changing file owner and group ownership:
@@ -60,8 +60,8 @@ sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://
 sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/config.py
 ```
 
-
-* Make your changes to the configuration file to suit your system.
-* Copy and paste your configuration file into the form on [PythonBuddy](https://pythonbuddy.com/) to verify that it has the correct Python syntax. The two org.eclipse.smarthome imports will fail but you can ignore that.
+#### Edit the config file to suit your system
+* Make your changes to the configuration file. See [configuration](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Configuration-File)
+* Copy and paste your configuration file into the form on [PythonBuddy](https://pythonbuddy.com/) to verify that the Python syntax. The two org.eclipse.smarthome imports will fail but you can ignore that.
 * Save the file.
 
