@@ -10,6 +10,11 @@ The following should be installed, configured, tested and working before continu
 * openHAB [persistence](https://docs.openhab.org/configuration/persistence.html) setup and working
 * [mylib](https://github.com/OH-Jython-Scripters/mylib)
 
+#### Check that the currently logged in user has the environment variable $OPENHAB_CONF set
+For this instruction to work, the currently logged in user must have the environment variable $OPENHAB_CONF set to the value of your openHAB configuration directory. If it's not set, do not continue further. Below is a linux example command that you can use to check this condition. It should return the name of the directory.
+```
+echo $OPENHAB_CONF
+```
 
 #### Download mapping files
 Download the [mapping files](https://github.com/OH-Jython-Scripters/ideAlarm/tree/master/transform) in the language of your choise and save them on your system where you keep your mappings files (in the transform folder) Example linux commands for downloading the English mapping files followed by changing file owner and group:
