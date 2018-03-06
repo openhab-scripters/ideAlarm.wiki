@@ -52,8 +52,8 @@ A vendor and technology agnostic open source automation software for your home. 
 ## Q
 ## R
 ## S
-### Section
-A section is one or more electronic devices (sensors) whose purpose is to detect events or changes in its environment and send the information to openHAB. (Previously used term was sensor)
+### Sensor
+A sensor is an electronic device whose purpose is to detect events or changes in its environment and send the information to openHAB.
 ### Sensor class
 Each [sensor](#sensor) is associated with one of two sensor classes (SENSOR_CLASS_A or SENSOR_CLASS_B).
 SENSOR_CLASS_A, sensor can be [tripped](#tripped) in both [arming modes](#arming-mode). E.g. "Armed Home" and "Armed Away".
