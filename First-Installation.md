@@ -53,7 +53,7 @@ Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire=
 #### Create and edit the config file
 * Download [The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
 
-Example linux commands for downloading the example configuration file followed by changing file owner and group:
+Example linux commands for doing that followed by changing file owner and group ownership:
 
 ```
 sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py
