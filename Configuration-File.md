@@ -3,8 +3,6 @@
 * [Syntax](#syntax) 
 * [Common Settings](#common-settings-for-all-alarm-zones) 
 * [Configuration of the alarm zones](#configuration-of-the-alarm-zones)
-* [Only a single zone can be synchronized with Domoticz](#only-a-single-zone-can-be-synchronized-with-domoticz)
-
 * [Check that the configuration file is valid Python](#check-that-your-configuration-file-is-valid-python)
 
 ## Naming
@@ -51,7 +49,7 @@ Below is an example of an alarm zone. (It's not the complete configuration file)
 * **name**:  (Required) Give your alarm zone a descriptive name.
 * **armingModeItem**: (Required) The openHAB item that you created for this zone. Holds the zones arming mode.
 * **statusItem**: (Required) The openHAB item that you created for this zone. Holds the zones event status.
-* **alertDevices**: (List items are optional) A [Python list](https://docs.python.org/2/tutorial/datastructures.html) containing the named openHAB switch items that shall be automatically switched on during an alert situation. Typically you put your siren item names here but it can actually be any kind of Domoticz devices that can be switched "On" and "Off". If you have no alert devices or you'd like to control them using custom logic you should supply an empty list `[]`
+* **alertDevices**: (List items are optional) A [Python list](https://docs.python.org/2/tutorial/datastructures.html) containing the named openHAB switch items that shall be automatically switched on during an alert situation. Typically you put your siren item names here but it can actually be any kind of openHAB item that can be switched "On" and "Off". If you have no alert devices or you'd like to control them using custom logic you should supply an empty list `[]`
 * **sensors**: See [Sensors in the configuration file](#sensors-in-the-configuration-file).
 * **armAwayToggleSwitch**: (Required) openHAB switch item to toggle alarm status between Disarmed and Armed away.
 * **armHomeToggleSwitch**: (Required) openHAB switch item to toggle alarm status between Disarmed and Armed home.
