@@ -24,7 +24,7 @@ addRule(bedRoomArming())
 
 ### A little bit more advanced jsr223 jython script:
 
-If you have a physical button device that you want to push 3 times to toggle the arming mode. You may want to do like this to make things more obscure, for example if you just use a lighting switch beside the entrance door for arming and disarming. [Security through obscurity](https://en.wikipedia.org/wiki/Security_through_obscurity) In the example below, that physical button item is named 'Spider_Pig_Button'. It's also using the `getItemValue` function from [mylib](https://github.com/OH-Jython-Scripters/mylib).
+If you have a physical button device that you want to push 3 times within 10 seconds to toggle the arming mode. You may want to do like this to make things more obscure, for example if you just use a lighting switch beside the entrance door for arming and disarming. [Security through obscurity](https://en.wikipedia.org/wiki/Security_through_obscurity) In the example below, that physical button item is named 'Spider_Pig_Button'. It's also using the `getItemValue` function from [mylib](https://github.com/OH-Jython-Scripters/mylib).
 
 ```python
 from openhab.rules import rule, addRule
