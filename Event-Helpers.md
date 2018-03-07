@@ -31,83 +31,9 @@ Function arguments:
 * zone: The zone object.
 * armingMode: The current arming mode.
 
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
+### onNagTimer(zone, nagSensors)
+If you have set up "nagging", this function will be called to remind you to close them.
 
 Function arguments:
 * zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
-
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
-
-Function arguments:
-* zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
+* nagSensors: A python list with all sensor objects that have been active (OPEN, ON) for too long.
