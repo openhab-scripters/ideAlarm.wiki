@@ -4,7 +4,7 @@ There are a few ways that you can arm and disarm an ideAlarm zone
 You can of course use the openHAB web GUI to switch the arming mode. This is not very convenient though and is probably useful only for testing.
 
 ## Programatically (E.g. using scripts)
-You can make scrips in any of openHAB's scripting environments. Below is a jsr223 Jython script example:
+You can make scrips in any of openHAB's scripting environments. Below is two jsr223 Jython script examples. Both of them are based on [Jython scripting for openHAB 2.x](https://github.com/steve-bate/openhab2-jython).
 
 ### A simple jsr223 Jython script example:
 
