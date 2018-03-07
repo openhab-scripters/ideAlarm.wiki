@@ -74,8 +74,9 @@ sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/__init__
 
 #### Create the config file
 * Download [The example two zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py) or as an alternative [The single zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/1_zone_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+* Change file owner to openhab and group information to openhab
 
-Example linux commands for downloading the two zones example configuration file followed by changing file owner and group information:
+Example linux commands for doing all of the above:
 
 ```
 sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py
@@ -84,6 +85,27 @@ sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/config.p
 
 #### Edit the config file to suit your system
 * Make your changes to the configuration file. See [configuration](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Configuration-File)
-* Copy and paste your configuration file into the form on [PythonBuddy](https://pythonbuddy.com/) to verify that the Python syntax. The two org.eclipse.smarthome imports will fail but you can ignore that.
+* Copy and paste your configuration file into the form on [PythonBuddy](https://pythonbuddy.com/) to verify that the Python syntax. The two org.eclipse.smarthome imports will fail but you can safely ignore that.
 * Save the file.
 
+#### Create a custom library script
+* Download the [custom  template](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/custom.py
+* Change file owner to openhab and group information to openhab
+
+Example linux commands for doing all of the above:
+
+```
+sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/custom.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py
+sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/custom.py
+```
+
+#### Download the 001_ideAlarm.py script
+* Download the [001_ideAlarm.py](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/jsr223/001_ideAlarm.py) and save it by the name  $OPENHAB_CONF/automation/jsr223/001_ideAlarm.py
+* Change file owner to openhab and group information to openhab
+
+Example linux commands for doing all of the above:
+
+```
+sudo wget -O $OPENHAB_CONF/automation/jsr223/001_ideAlarm.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/jsr223/001_ideAlarm.py
+sudo chown openhab:openhab $OPENHAB_CONF/automation/jsr223/001_ideAlarm.py
+```
