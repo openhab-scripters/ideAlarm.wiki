@@ -24,14 +24,12 @@ Function arguments:
 * oldZoneStatus: The previous zone status.
 * errorMessage: Holds an error message (string) when an error has occurred, typically when trying to arm a zone with tripped sensors.
 
-### onXXX(zone, newArmingMode, oldArmingMode)
-This function XXXXXXXX.
+### onArmingWithOpenSensors(zone, armingMode)
+There might be open sensors when trying to arm. If so, this function gets called. (That doesn't necessarily need to be an error condition). However if the zone has been configured not to allow opened sensors during arming, the function onZoneStatusChange will be called with status ERROR.
 
 Function arguments:
 * zone: The zone object.
-* newArmingMode: The current arming mode.
-* oldArmingMode: The previous arming mode.
-
+* armingMode: The current arming mode.
 
 ### onXXX(zone, newArmingMode, oldArmingMode)
 This function XXXXXXXX.
