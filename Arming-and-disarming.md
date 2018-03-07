@@ -53,7 +53,7 @@ addRule(spiderPig())
 
 Here is what the 2 items look like:
 
-'''python
+```python
 Number Count_Spider_Pig  {expire="10s,command=0"}
 Switch Spider_Pig_Button "Spider pig button" <switch> {channel="zwave:device:XXXXXXX:nodeNN:sensor_binary1"}
-'''
+```
