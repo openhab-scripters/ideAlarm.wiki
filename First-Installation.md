@@ -17,7 +17,7 @@ echo $OPENHAB_CONF
 ```
 
 #### Download mapping files
-Download the [mapping files](https://github.com/OH-Jython-Scripters/ideAlarm/tree/master/transform) in the language of your choise and save them on your system where you keep your mappings files (in the transform folder) Example linux commands for downloading the English mapping files followed by changing file owner and group:
+Download the [mapping files](https://github.com/OH-Jython-Scripters/ideAlarm/tree/master/transform) in the language of your choise and save them on your system where you keep your mappings files (in the transform folder) Example linux commands for downloading the English mapping files followed by changing file owner and group information.
 
 ```
 sudo wget -O $OPENHAB_CONF/transform/en_armingmode.map https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/transform/en_armingmode.map
@@ -60,7 +60,7 @@ Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire=
 * Set the directory permissions to 775.
 * Set the directory group to openhab and owner to openhab.
 * Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/__init__.py
-* Change the file owner to openhab and group to openhab
+* Change file owner to openhab and group information to openhab
 
 Example linux commands for doing all of the above:
 
@@ -75,7 +75,7 @@ sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/__init__
 #### Create the config file
 * Download [The example two zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py) or as an alternative [The single zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/1_zone_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
 
-Example linux commands for downloading the two zones example configuration file followed by changing file owner and group ownership:
+Example linux commands for downloading the two zones example configuration file followed by changing file owner and group information:
 
 ```
 sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py
