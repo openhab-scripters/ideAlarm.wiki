@@ -41,6 +41,14 @@ The ideAlarm object is the top level parent object of ideAlarm. It provides func
 	+ 	+ `if ideAlarm.getZoneStatus('My Home') in [ZONESTATUS['ALERT'], ZONESTATUS['TRIPPED']]:`
 
 
+* ### ideAlarm.getAlertingZonesCount():
+	+ Returns the total count of alarm zones which has the status `ZONESTATUS['ALERT']`.
+	+ **Return value**
+	+ 	+ (integer)
+	+ **Usage example**
+	+ 	+ `numAlertingZones = ideAlarm.getAlertingZonesCount()`
+
+
 ## alarm object constants
 ```
 ZONESTATUS = {'NORMAL': 0, 'ALERT': 1, 'ERROR': 2, 'TRIPPED': 3, 'ARMING': 4}
