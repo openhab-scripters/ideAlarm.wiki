@@ -14,5 +14,9 @@ In order to be able to help you and to give you the best support, please include
 * Make the error happen and copy the relevant text from the openHAB log to your issue report. (Use a code block please)
 * Describe (if relevant) how to reproduce the problem reported.
 
+## Troubleshooting
+* Check that you have the latest version of ideAlarm. See [updating ideAlarm](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Updating-ideAlarm).
+* If you just upgraded from an earlier version, check again that you made the necessary steps according to the [release notices](https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/RELEASE_NOTICES_PLEASE_READ.md)
+* Check your [configuration file](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Configuration-File).
 
 
