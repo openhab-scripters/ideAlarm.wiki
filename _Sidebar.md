@@ -7,7 +7,6 @@
 * [Arming and disarming][armingdisarming]
 * [Event Helpers][eventhelpers]
 * [ideAlarm API][api]
-* [API Script Examples][script-examples]
 * [Updating ideAlarm][update]
 * [Uninstalling ideAlarm][uninstall]
 * [Troubleshooting/FAQ][trouble]
@@ -22,7 +21,6 @@
 [eventhelpers]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Event-Helpers
 [customization]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Customization-Scripts
 [api]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/ideAlarm-API
-[script-examples]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Script-examples-using-dzVents
 [update]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Updating-ideAlarm
 [uninstall]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Uninstalling
 [trouble]: https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Troubleshooting-and-FAQ
