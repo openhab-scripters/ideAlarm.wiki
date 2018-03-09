@@ -9,6 +9,9 @@ Just toggle one of the 2 arming mode toggle switches that you have defined for y
 #### Will I get discount on my home insurance if I use ideAlarm?
 No. ideAlarm will never be graded and as such won’t meet the requirements of home insurance companies. It won’t allow to become a professionally monitored security system. On the other hand, you don't have to pay for monthly monitoring to a surveillance company. No expenses for maintenance contracts.
 
+#### How can I improve the security of ideAlarm
+* Get an UPS to your openHAB hardware. An intruder might cut the power.
+
 #### I believe I've found a bug
 Please [Open an issue](https://github.com/OH-Jython-Scripters/ideAlarm/issues)
 In order to be able to help you and to give you the best support, please include the following information:
