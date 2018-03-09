@@ -59,7 +59,7 @@ Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire=
 * Create the directory $OPENHAB_CONF/automation/lib/python/idealarm
 * Set the directory permissions to 775.
 * Set the directory group to openhab and owner to openhab.
-* Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/__init__.py
+* Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  `$OPENHAB_CONF/automation/lib/python/idealarm/__init__.py`
 * Change file owner to openhab and group information to openhab
 
 Example linux commands for doing all of the above:
