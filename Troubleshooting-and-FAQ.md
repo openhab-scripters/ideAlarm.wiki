@@ -6,6 +6,9 @@
 #### How do I reset the alarm Zone status after an alert?
 Just toggle one of the 2 arming mode toggle switches that you have defined for your alarm zone. That will disarm the zone and it will also reset the zone's status to "Normal". Sirens will be switched off automatically.
 
+#### Will I get discount on my home insurance if I use ideAlarm?
+No. ideAlarm will never be graded and as such won’t meet the requirements of home insurance companies. It won’t allow to become a professionally monitored security system. On the other hand, you don't have to pay for monthly monitoring to a surveillance company. No expenses for maintenance contracts.
+
 #### I believe I've found a bug
 Please [Open an issue](https://github.com/OH-Jython-Scripters/ideAlarm/issues)
 In order to be able to help you and to give you the best support, please include the following information:
