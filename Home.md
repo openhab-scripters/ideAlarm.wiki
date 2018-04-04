@@ -3,7 +3,7 @@ ideAlarm is written in Jython and runs on openHAB 2.
 
 The name ideAlarm comes from merging the two words ideal and alarm.
 
-Your home is your castle. Keeping it safe and secure is a top priority of many homeowners. With ideAlarm, you can easily set up your own DIY Home Security System using the sensors that you already have in Domoticz.
+Your home is your castle. Keeping it safe and secure is a top priority of many homeowners. With ideAlarm, you can easily set up your own DIY Home Security System using the sensors that you already use in openHAB.
 
 #### Reliability
 A dedicated home security system might provide higher reliability than what you achive by a DIY system. It depends how you set things up. With that said, in case don't already own a dedicated home security system but you still want to take advantage of the capabilities of your home automation system together with all its sensors you might want to use it to set up your own DIY home alarm system. Please make sure that you've read and understood the [disclaimer](https://github.com/OH-Jython-Scripters/ideAlarm#disclaimer)
