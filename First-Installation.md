@@ -5,7 +5,7 @@
 The following should be installed, configured, tested and working before continuing with installing ideAlarm:
 
 * [openHAB](https://docs.openhab.org/index.html) version **2.2** or later
-* [Jython scripting for openHAB 2.x](https://github.com/steve-bate/openhab2-jython)
+* [Jython scripting for openHAB 2.x](https://github.com/OH-Jython-Scripters/openhab2-jython)
 * openHAB [expire binding](https://docs.openhab.org/addons/bindings/expire1/readme.html)
 * openHAB [persistence](https://docs.openhab.org/configuration/persistence.html) setup and working
 * [mylib](https://github.com/OH-Jython-Scripters/mylib)
