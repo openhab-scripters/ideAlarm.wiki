@@ -10,6 +10,8 @@ The following should be installed, configured, tested and working before continu
 * openHAB [persistence](https://docs.openhab.org/configuration/persistence.html) setup and working
 * [mylib](https://github.com/OH-Jython-Scripters/mylib)
 
+_Make sure the item ZZZ_Test_Reload_Finished is created (see https://github.com/OH-Jython-Scripters/mylib/blob/master/lib/python/mylib/utils.py)
+
 #### Check that the currently logged in user has the environment variable $OPENHAB_CONF set
 For this instruction to work, the currently logged in user must have the environment variable $OPENHAB_CONF set to the value of your openHAB configuration directory. If it's not set, do not continue further. Below is a linux example command that you can use to check this condition. It should return the name of the directory.
 ```
