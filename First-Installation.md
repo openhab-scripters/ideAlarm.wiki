@@ -4,13 +4,15 @@
 
 The following should be installed, configured, tested and working before continuing with installing ideAlarm:
 
-* [openHAB](https://docs.openhab.org/index.html) version **2.2** or later
-* [Jython scripting for openHAB 2.x](https://github.com/OH-Jython-Scripters/openhab2-jython)
+* [openHAB](https://docs.openhab.org/index.html) version **2.3** or later
+* [lucid, an openHAB 2.x jsr223 Jython helper library](https://github.com/OH-Jython-Scripters/lucid)
 * openHAB [expire binding](https://docs.openhab.org/addons/bindings/expire1/readme.html)
 * openHAB [persistence](https://docs.openhab.org/configuration/persistence.html) setup and working
-* [mylib *](https://github.com/OH-Jython-Scripters/mylib)
 
-_* Make sure the item ZZZ_Test_Reload_Finished is created_ (see https://github.com/OH-Jython-Scripters/mylib/blob/master/lib/python/mylib/utils.py)
+_* Create an openHAB item named `ZZZ_Test_Reload_Finished` and put it last in your items file. Make that item persisted "on change". In the example below, persistance "on change" is assigned to the group `G_PersistOnChange`
+```
+String ZZZ_Test_Reload_Finished (G_PersistOnChange) // Used for checking if reloading 
+```
 
 #### Check that the currently logged in user has the environment variable $OPENHAB_CONF set
 For this instruction to work, the currently logged in user must have the environment variable $OPENHAB_CONF set to the value of your openHAB configuration directory. If it's not set, do not continue further. Below is a linux example command that you can use to check this condition. It should return the name of the directory.
@@ -30,13 +32,18 @@ sudo chown openhab:openhab $OPENHAB_CONF/transform/en_zonestatus.map
 ```
 
 #### Define Item Groups (needed for persistence)
-Below is an example how you can define some groups to help organize your ideAlarm Items. The important thing here is not the names of the groups but rather that you have defined your persistence so that the group **G_Persist** will be persisted on change and on system start up.
+Below is an example how you can define some groups to help organize your ideAlarm Items. The important thing here is not the names of the groups but rather that you have defined your persistence so that the group **G_PersistOnChange** will be persisted on change and on system start up.
 ```
-Group G_Persist // Persist on change and system start up
-Group G_AlarmArmingMode (G_Persist)
-Group G_AlarmStatus (G_Persist)
-Group G_VirtualDevice (G_Persist)
+Group G_PersistOnChange // Persist on change and system start up
+Group G_PersistOnUpdate // Persist on change and system start up. For temp, humidity sensors etc.
+
+Group G_VirtualDevice (G_PersistOnChange)
 Group G_Timer
+Group G_Alarm (G_PersistOnChange)
+Group G_Alarm_Z1 (G_Alarm)
+Group G_Alarm_Z2 (G_Alarm)
+Group G_AlarmArmingMode (G_Alarm)
+Group G_AlarmStatus (G_Alarm)
 ```
 
 #### Create Items for each alarm zone you intend to use
