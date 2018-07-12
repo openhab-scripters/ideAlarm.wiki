@@ -64,31 +64,40 @@ Switch Z1_Alert_Max_Timer "Z1 alert maximum time [%s]" <time> (G_Timer) {expire=
 ```
 
 #### Create the ideAlarm library directory and files
-* Create the directory $OPENHAB_CONF/automation/lib/python/idealarm
+
+NOTE!!! The EXTRA_JAVA_OPTS environment variable that you previously have set up in /etc/default/openhab2 tells python where to find library files. The [jsr223 documentation](https://www.openhab.org/docs/configuration/jsr223-jython.html) suggests adding `-Dpython.path=/etc/openhab2/lib/python` You might have chosen `-Dpython.path=/etc/openhab2/automation/lib/python` instead. Both works, but the important thing here is that you remember your choice. Restart openHAB if you change the EXTRA_JAVA_OPTS environment variable.
+
+Instructions will be followed by examples
+
+* Set a temporary user variable named $OH_PY_LIB to point on your python library directory. It should match whatever directory that you have set up in the EXTRA_JAVA_OPTS environment variable above.
+* Check that your user variable is now pointing to a valid directory.
+* Create the directory $OH_PY_LIB/idealarm
 * Set the directory permissions to 775.
 * Set the directory group to openhab and owner to openhab.
-* Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  `$OPENHAB_CONF/automation/lib/python/idealarm/__init__.py`
+* Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  `OH_PY_LIB/idealarm/__init__.py`
 * Change file owner to openhab and group information to openhab
 
 Example linux commands for doing all of the above:
 
 ```
-sudo mkdir $OPENHAB_CONF/automation/lib/python/idealarm
-sudo chmod 775 $OPENHAB_CONF/automation/lib/python/idealarm
-sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm
-sudo wget -O $OPENHAB_CONF/automation/lib/python/idealarm/__init__.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py
-sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/__init__.py
+export OH_PY_LIB=$OPENHAB_CONF/automation/lib/python # Change this line to match your EXTRA_JAVA_OPTS
+ls -ld $OH_PY_LIB # Should output a valid directory
+sudo mkdir $OH_PY_LIB/idealarm
+sudo chmod 775 $OH_PY_LIB/idealarm
+sudo chown openhab:openhab $OH_PY_LIB/idealarm
+sudo wget -O $OH_PY_LIB/idealarm/__init__.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py
+sudo chown openhab:openhab $OH_PY_LIB/idealarm/__init__.py
 ```
 
 #### Create the config file
-* Download [The example two zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py) or as an alternative [The single zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/1_zone_example_config.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+* Download [The example two zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py) or as an alternative [The single zones config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/1_zone_example_config.py) and save it by the name  $OH_PY_LIB/idealarm/config.py
 * Change file owner to openhab and group information to openhab
 
 Example linux commands for doing all of the above:
 
 ```
-sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py
-sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/config.py
+sudo wget -nc -O $OH_PY_LIB/idealarm/config.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py
+sudo chown openhab:openhab $OH_PY_LIB/idealarm/config.py
 ```
 
 #### Edit the config file to suit your system
@@ -97,14 +106,14 @@ sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/config.p
 * Save the file.
 
 #### Create a custom library script
-* Download the [custom  template](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py) and save it by the name  $OPENHAB_CONF/automation/lib/python/idealarm/custom.py
+* Download the [custom  template](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py) and save it by the name  $OH_PY_LIB/idealarm/custom.py
 * Change file owner to openhab and group information to openhab
 
 Example linux commands for doing all of the above:
 
 ```
-sudo wget -nc -O $OPENHAB_CONF/automation/lib/python/idealarm/custom.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py
-sudo chown openhab:openhab $OPENHAB_CONF/automation/lib/python/idealarm/custom.py
+sudo wget -nc -O $OH_PY_LIB/idealarm/custom.py https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/custom_template.py
+sudo chown openhab:openhab $OH_PY_LIB/idealarm/custom.py
 ```
 
 #### Download the 001_ideAlarm.py script
