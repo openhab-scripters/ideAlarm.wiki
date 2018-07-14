@@ -23,7 +23,7 @@ Interval for how often (in integer minutes) ideAlarm shall nag you about doors e
 You can specify a logging level for ideAlarm. Read more about [openHAB logging](https://docs.openhab.org/administration/logging.html).
 
 ## Configuration of the alarm zones
-[The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/1_zone_example_config.py) has defined a single alarm zone. If you need multiple alarm zones, you might want to have a look at [The double zones example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/2_zones_example_config.py).
+[The example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/1_zone_example_config.py) has defined a single alarm zone. If you need multiple alarm zones, you might want to have a look at [The double zones example config file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/2_zones_example_config.py).
 
 The benefit of having multiple alarm zones is that you can arm them differently. That is, you might want to arm your home as 'Armed Home' while you want the tenants area 'Disarmed' and the garden shed armed as 'Armed Away'. However don’t over-complicate things by creating unnecessary alarm zones as it's very easy to add more zones afterwards.
 
