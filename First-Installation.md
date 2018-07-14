@@ -45,8 +45,8 @@ Group G_AlarmStatus 		(G_Alarm)
 For each alarm zone that you wish to define, create the following items through text .items files located in the $OPENHAB_CONF/items folder. You are advised to keep the naming convention suggested at least until everything is set up and works well. Your first zone's items get item names starting with 'Z1'. Prepend your second zone items with 'Z2' etc.
 
 ```
-Number Z1_Arming_Mode 		"Z1 Arming Mode: 	[MAP(en_armingmode.map):%s]" 	<alarm>	(G_AlarmArmingMode)
-Number Z1_Status 		"Z1 Status: 		[MAP(en_zonestatus.map):%s]" 	<alarm> (G_AlarmStatus)
+Number Z1_Arming_Mode 		"Z1 Arming Mode: [MAP(en_armingmode.map):%s]" 	<alarm>	(G_AlarmArmingMode)
+Number Z1_Status 		"Z1 Status: [MAP(en_zonestatus.map):%s]" 	<alarm> (G_AlarmStatus)
 
 Switch Toggle_Z1_Armed_Away 	"Toggle Z1 Armed Away" 					<switch> 	(G_VirtualDevice) 	{expire="1s,command=OFF"}
 Switch Toggle_Z1_Armed_Home 	"Toggle Z1 Armed Home" 					<switch> 	(G_VirtualDevice) 	{expire="1s,command=OFF"}
