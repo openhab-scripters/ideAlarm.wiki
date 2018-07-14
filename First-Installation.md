@@ -29,20 +29,34 @@ sudo wget -O $OPENHAB_CONF/transform/en_zonestatus.map https://github.com/OH-Jyt
 sudo chown openhab:openhab $OPENHAB_CONF/transform/en_zonestatus.map
 
 ```
-
-#### Define Item Groups (needed for persistence)
-Below is an example how you can define some groups to help organize your ideAlarm Items. The important thing here is not the names of the groups but rather that you have defined your persistence so that the group **G_PersistOnChange** will be persisted on change and on system start up.
-```
 Group G_PersistOnChange // Persist on change and system start up
 Group G_PersistOnUpdate // Persist on change and system start up. For temp, humidity sensors etc.
 
-Group G_VirtualDevice (G_PersistOnChange)
+Group G_VirtualDevice 		(G_PersistOnChange)
 Group G_Timer
-Group G_Alarm (G_PersistOnChange)
-Group G_Alarm_Z1 (G_Alarm)
-Group G_Alarm_Z2 (G_Alarm)
-Group G_AlarmArmingMode (G_Alarm)
-Group G_AlarmStatus (G_Alarm)
+Group G_Alarm 			(G_PersistOnChange)
+Group G_Alarm_Z1 		(G_Alarm)
+Group G_Alarm_Z2 		(G_Alarm)
+Group G_AlarmArmingMode 	(G_Alarm)
+Group G_AlarmStatus 		(G_Alarm)
+```
+
+#### Create Items for each alarm zone you intend to use
+For each alarm zone that you wish to define, create the following items through text .items files located in the $OPENHAB_CONF/items folder. You are advised to keep the naming convention suggested at least until everything is set up and works well. Your first zone's items get item names starting with 'Z1'. Prepend your second zone items with 'Z2' etc.
+
+```
+Number Z1_Arming_Mode 		"Z1 Arming Mode: 	[MAP(en_armingmode.map):%s]" 	<alarm> 	(G_AlarmArmingMode)
+Number Z1_Status 		"Z1 Status: 		[MAP(en_zonestatus.map):%s]" 	<alarm> 	(G_AlarmStatus)
+
+Switch Toggle_Z1_Armed_Away 	"Toggle Z1 Armed Away" 					<switch> 	(G_VirtualDevice) 	{expire="1s,command=OFF"}
+Switch Toggle_Z1_Armed_Home 	"Toggle Z1 Armed Home" 					<switch> 	(G_VirtualDevice) 	{expire="1s,command=OFF"}
+
+Number Z1_Open_Sections 	"Z1 open sections [%.0f]" 				<door> 		(G_VirtualDevice)
+
+Switch Z1_Entry_Timer 		"Z1 entry timer [%s]" 					<time> 		(G_Timer) 		{expire="15s,command=OFF"}
+Switch Z1_Exit_Timer 		"Z1 exit timer [%s]" 					<time> 		(G_Timer) 		{expire="2m,command=OFF"}
+Switch Z1_Nag_Timer 		"Z1 nag timer [%s]" 					<time> 		(G_Timer) 		{expire="4m,command=OFF"}
+Switch Z1_Alert_Max_Timer 	"Z1 alert maximum time [%s]" 				<time> 		(G_Timer) 		{expire="20s,command=OFF"}
 ```
 
 #### Create Items for each alarm zone you intend to use
