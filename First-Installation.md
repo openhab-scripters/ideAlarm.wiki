@@ -8,10 +8,6 @@ The following should be installed, configured, tested and working before continu
 * [lucid, an openHAB 2.x jsr223 Jython helper library](https://github.com/OH-Jython-Scripters/lucid)
 * openHAB [expire binding](https://docs.openhab.org/addons/bindings/expire1/readme.html)
 * openHAB [persistence](https://docs.openhab.org/configuration/persistence.html) setup and working. See the [item groups suggestions](#define-item-groups-needed-for-persistence) below.
-* Create an openHAB item named `ZZZ_Test_Reload_Finished` and put it last in your items file. Make that item persisted "on change". In the example below, persistance "on change" is assigned to the group `G_PersistOnChange`
-```
-String ZZZ_Test_Reload_Finished (G_PersistOnChange) // Used for checking if reloading 
-```
 
 #### Check that the currently logged in user has the environment variable $OPENHAB_CONF set
 For this instruction to work, the currently logged in user must have the environment variable $OPENHAB_CONF set to the value of your openHAB configuration directory. If it's not set, do not continue further. Below is a linux example command that you can use to check this condition. It should return the name of the directory.
