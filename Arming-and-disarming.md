@@ -57,3 +57,22 @@ Here is what the 2 items look like:
 Number Count_Spider_Pig  {expire="10s,command=0"}
 Switch Spider_Pig_Button "Spider pig button" <switch> {channel="zwave:device:XXXXXXX:nodeNN:sensor_binary1"}
 ```
+
+## MQTT Alarm Control Panel
+**(Untested)** You can easily integrate an Alarm Control Panel that communicates using MQTT. For example the [MQTT Alarm Control Panel for Home Assistant project](https://www.hackster.io/thanksmister/mqtt-alarm-control-panel-for-home-assistant-a206cc) might work well for integration with ideAlarm.
+
+PREREQUISITS:
+* You'd need to set up a MQTT server. Unless you already have one you'd probably want to set up a MQTT message broker such as [Mosquitto](http://mosquitto.org/) on the same server as the one that runs openHAB.
+* openHAB [MQTT Binding](https://www.openhab.org/addons/bindings/mqtt1/) should be installed and configured.
+* Add two openHAB items like in the example below:
+  ```
+  String Alarm_CPanel_State   "Alarm CPanel state [%s]" {mqtt=">[mybroker:home/alarm/set:command:*:default]>[mybroker:myhouse/office/light:command:OFF:0]"}
+  String Alarm_CPanel_Command "Alarm CPanel command [%s]" {mqtt="<[mybroker:home/alarm/set:command:default]"}
+  ```
+
+  In the example above, mybroker is the broker alias as it was defined in the openHAB configuration.
+
+The Alarm Control Panel will send an update to the `Alarm_CPanel_Command` item with a payload to notify ideAlarm to arm or disarm. The MQTT service will use the `Alarm_CPanel_State` item with the payload to notify the Alarm Control Panel of the current ideAlarm state, which will update the interface accordingly.
+
+When the prerequisites are met, it's time to make a [Custom Helper Function](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Event-Helpers) that will synchronize your newly created items `Alarm_CPanel_State` and `Alarm_CPanel_State` with an ideAlarm zone.
+
