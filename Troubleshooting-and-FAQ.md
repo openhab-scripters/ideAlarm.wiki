@@ -21,6 +21,7 @@ In order to be able to help you and to give you the best support, please include
 * Describe (if relevant) how to reproduce the problem reported.
 
 ## Troubleshooting
+* Check that lucid scripts runs fine. Do that by setting up the lucid [Hello World](https://github.com/OH-Jython-Scripters/lucid/blob/master/Script%20Examples/helloWorld.py) example script.
 * Check that you have the latest version of ideAlarm. See [updating ideAlarm](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Updating-ideAlarm).
 * If you just upgraded from an earlier version, check again that you made the necessary steps according to the [release notices](https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/RELEASE_NOTICES_PLEASE_READ.md)
 * Check your [configuration file](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Configuration-File).
