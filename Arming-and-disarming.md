@@ -76,3 +76,24 @@ The Alarm Control Panel will send an update to the `Alarm_CPanel_Command` item w
 
 When the prerequisites are met, it's time to make a [Custom Helper Function](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Event-Helpers) that will synchronize your newly created items `Alarm_CPanel_State` and `Alarm_CPanel_State` with an ideAlarm zone. There is a [template custom script](https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/automation/lib/python/idealarm/custom_template.py) that we will use as a starter.
 
+Change the function onArmingModeChange so that it updates the `Alarm_CPanel_State` item when there is a change of arming mode for a zone. Below is an example:
+```python
+def onArmingModeChange(zone, newArmingMode, oldArmingMode):
+    '''
+    This function will be called when there is a change of arming mode for a zone.
+    oldArmingMode is None when initializing.
+    '''
+    if zone.zoneNumber == 1:
+        if oldArmingMode is not None:
+            pass
+
+        if newArmingMode == ARMINGMODE['DISARMED']:
+            events.sendCommand('Alarm_CPanel_State', 'disarmed')
+        elif newArmingMode == ARMINGMODE['ARMED_HOME']:
+            events.sendCommand('Alarm_CPanel_State', 'armed_home')
+        elif newArmingMode == ARMINGMODE['ARMED_AWAY']:
+            events.sendCommand('Alarm_CPanel_State', 'armed_away')
+
+    log.debug('Custom function: onArmingModeChange: '+zone.name.decode('utf-8')+' ---> '+kw(ARMINGMODE, newArmingMode))
+
+```
