@@ -26,8 +26,9 @@ sudo chown openhab:openhab $OPENHAB_CONF/transform/en_zonestatus.map
 
 ```
 
-#### Create Items for each alarm zone you intend to use
-For each alarm zone that you wish to define, create the following items through text .items files located in the $OPENHAB_CONF/items folder. You are advised to keep the naming convention suggested at least until everything is set up and works well. Your first zone's items get item names starting with 'Z1'. Prepend your second zone items with 'Z2' etc.
+#### Create the following Item Groups
+Some Items need to be persisted for ideAlarm to work. It's convenient to [set up persistence](https://www.openhab.org/docs/configuration/persistence.html) to certain item groups. The naming of the first two groups below is just a suggestion. You may name them differently but we recommend you to use these names. The important thing is that items belonging to the groups following gets persisted to restore your system after a restart.
+
 ```
 Group G_PersistOnChange // Persist on change and system start up
 Group G_PersistOnUpdate // Persist on change and system start up. For temp, humidity sensors etc.
