@@ -66,7 +66,7 @@ PREREQUISITS:
 * openHAB [MQTT Binding](https://www.openhab.org/addons/bindings/mqtt1/) should be installed and configured.
 * Add two openHAB items like in the example below:
   ```
-  String Alarm_CPanel_State   "Alarm CPanel state [%s]" {mqtt=">[mybroker:home/alarm/set:command:*:default]>[mybroker:myhouse/office/light:command:OFF:0]"}
+  String Alarm_CPanel_State   "Alarm CPanel state [%s]" {mqtt=">[mybroker:home/alarm/set:command:*:default]"}
   String Alarm_CPanel_Command "Alarm CPanel command [%s]" {mqtt="<[mybroker:home/alarm/set:command:default]"}
   ```
 
@@ -74,5 +74,5 @@ PREREQUISITS:
 
 The Alarm Control Panel will send an update to the `Alarm_CPanel_Command` item with a payload to notify ideAlarm to arm or disarm. The MQTT service will use the `Alarm_CPanel_State` item with the payload to notify the Alarm Control Panel of the current ideAlarm state, which will update the interface accordingly.
 
-When the prerequisites are met, it's time to make a [Custom Helper Function](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Event-Helpers) that will synchronize your newly created items `Alarm_CPanel_State` and `Alarm_CPanel_State` with an ideAlarm zone.
+When the prerequisites are met, it's time to make a [Custom Helper Function](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/Event-Helpers) that will synchronize your newly created items `Alarm_CPanel_State` and `Alarm_CPanel_State` with an ideAlarm zone. There is a [template custom script](https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/automation/lib/python/idealarm/custom_template.py) that we will use as a starter.
 
