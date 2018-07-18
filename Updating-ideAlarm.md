@@ -2,6 +2,7 @@
 The [release notices](https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/RELEASE_NOTICES_PLEASE_READ.md) contains important notes about steps that you might have to do before updating. If you are updating from an older release you should go through all the required steps. If you don't pay attention to them, your ideAlarm system will likely fail to work.
 
 ## Update procedure
+(Example commands will follow)
 * Set a temporary user variable named $OH_PY_LIB to point on your python library directory. It should match whatever directory that you have set up in the EXTRA_JAVA_OPTS environment variable. (As described in [First Installation](https://github.com/OH-Jython-Scripters/ideAlarm/wiki/First-Installation) )
 * Check that your user variable is now pointing to a valid directory.
 * Download [The library init file](https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/automation/lib/python/idealarm/__init__.py) and save it by the name  `$OPENHAB_CONF/automation/lib/python/idealarm/__init__.py` overwriting the previous file.
