@@ -20,8 +20,8 @@ Download the [mapping files](https://github.com/OH-Jython-Scripters/ideAlarm/tre
 
 ```
 sudo wget -O $OPENHAB_CONF/transform/en_armingmode.map https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/transform/en_armingmode.map
-sudo chown openhab:openhab $OPENHAB_CONF/transform/en_zonestatus.map
-sudo wget -O $OPENHAB_CONF/transform/en_zonestatus.map https://github.com/OH-Jython-Scripters/ideAlarm/blob/master/transform/en_zonestatus.map
+sudo chown openhab:openhab $OPENHAB_CONF/transform/en_armingmode.map
+sudo wget -O $OPENHAB_CONF/transform/en_zonestatus.map https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/transform/en_zonestatus.map
 sudo chown openhab:openhab $OPENHAB_CONF/transform/en_zonestatus.map
 
 ```
