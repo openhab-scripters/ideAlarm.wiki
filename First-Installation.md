@@ -19,6 +19,8 @@ echo $OPENHAB_CONF
 Download the [mapping files](https://github.com/OH-Jython-Scripters/ideAlarm/tree/master/transform) in the language of your choise and save them on your system where you keep your mappings files (in the transform folder) Example linux commands for downloading the English mapping files followed by changing file owner and group information.
 
 ```
+sudo mkdir -p $OPENHAB_CONF/transform
+sudo chown openhab:openhab $OPENHAB_CONF/transform
 sudo wget -O $OPENHAB_CONF/transform/en_armingmode.map https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/transform/en_armingmode.map
 sudo chown openhab:openhab $OPENHAB_CONF/transform/en_armingmode.map
 sudo wget -O $OPENHAB_CONF/transform/en_zonestatus.map https://raw.githubusercontent.com/OH-Jython-Scripters/ideAlarm/master/transform/en_zonestatus.map
